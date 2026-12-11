@@ -1,0 +1,4 @@
+mlx-whisper==0.4.3
+faster-whisper==1.2.1
+sherpa-onnx==2.0.4
+-r requirements.txt

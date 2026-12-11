@@ -1,0 +1,5 @@
+gradio==6.33.0
+huggingface-hub
+numpy
+onnxruntime
+tokenizers
