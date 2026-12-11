@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  font: 100%/1.55 system-ui, sans-serif;
+  background: #191712;
+  color: #fbf3e3;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(58rem, 100%); margin: auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; }
+header { padding: .5rem 0 1.5rem; }
+header p { color: #e8bc78; margin-bottom: 0; }
+h1 { font: 700 clamp(3rem, 9vw, 6rem)/1 Georgia, serif; margin: .2em 0; letter-spacing: -.05em; }
+h2 { margin: 0 0 .75rem; }
+section { border-top: 1px solid #61513a; padding: 1.5rem 0; }
+label { display: block; margin-bottom: .35rem; }
+.controls { display: flex; gap: .5rem; }
+input, button, select { font: inherit; }
+input[type=search], select { border: 1px solid #78694f; border-radius: .4rem; background: #2a251d; color: inherit; padding: .6rem; }
+input[type=search] { flex: 1; min-width: 0; }
+select { width: 100%; }
+button { border: 0; border-radius: .4rem; padding: .6rem 1rem; background: #ffc878; color: #20170d; font-weight: 700; cursor: pointer; }
+.option { margin-top: .75rem; }
+a { color: #ffd18b; }
+ul { padding-left: 1.3rem; }
+li { margin-block: .4rem; }
+.summary { white-space: pre-wrap; }
+.transcript { max-height: 34rem; overflow: auto; }

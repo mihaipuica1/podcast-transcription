@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Între Showuri · Arhivă</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./archive.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <p id="count" aria-live="polite">Se încarcă arhiva…</p>
+    <h1>Între Showuri</h1>
+  </header>
+  <section aria-labelledby="search-title">
+    <h2 id="search-title">Caută o fază</h2>
+    <form id="search">
+      <label for="query">Ce îți amintești?</label>
+      <div class="controls">
+        <input id="query" type="search" placeholder="Episodul cu gluma cu pizza" required>
+        <button>Caută</button>
+      </div>
+      <label class="option"><input id="semantic" type="checkbox"> Include sugestii semantice</label>
+    </form>
+    <p id="status" role="status"></p>
+    <div id="results"></div>
+  </section>
+  <section aria-labelledby="episode-title">
+    <h2 id="episode-title">Episoade</h2>
+    <label for="episode">Alege un episod</label>
+    <select id="episode"><option value="">Selectează…</option></select>
+    <div id="detail"></div>
+  </section>
+</main>
+</body>
+</html>
