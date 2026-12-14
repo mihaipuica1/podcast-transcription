@@ -25,3 +25,23 @@ ul { padding-left: 1.3rem; }
 li { margin-block: .4rem; }
 .summary { white-space: pre-wrap; }
 .transcript { max-height: 34rem; overflow: auto; }
+main { width:min(73rem,100%); }
+nav { display:flex; gap:.4rem; margin-bottom:1rem; }
+nav button:not([aria-pressed=true]), #episodes button, h4 button { background:transparent; color:inherit; }
+nav button:not([aria-pressed=true]):hover, #episodes button:hover, #episodes button[aria-current] { background:#403322; color:#ffce83; }
+small { color:#c8beab; display:block; max-width:65ch; }
+mark { color:#20170d; background:#ffce70; border-radius:.18em; padding:0 .12em; font-weight:750; }
+.browser { display:grid; grid-template-columns:minmax(15rem, 32%) minmax(0,1fr); gap:2rem; }
+#filter, #episodes button { width:100%; }
+#episodes { max-height:65vh; overflow:auto; margin-top:.8rem; }
+#episodes button { text-align:left; font-size:.94rem; padding:.7rem; border-bottom:1px solid #443c30; }
+#detail { overflow-wrap:anywhere; }
+#detail:focus { outline:none; }
+h4 button { font-size:1.15rem; color:#ffce83; padding:0; text-align:left; }
+h4 button:hover { text-decoration:underline; }
+h4 { margin:1.5rem 0 .4rem; }
+ul { padding:0; list-style:none; margin-top:.4rem; }
+li { padding:.65rem 0; border-bottom:1px solid #443c30; }
+li a { font-variant-numeric:tabular-nums; white-space:nowrap; }
+summary { cursor:pointer; font-weight:700; margin-top:1rem; }
+@media(max-width:720px){.browser{grid-template-columns:100%;gap:1.3rem} #episodes{max-height:13rem} }

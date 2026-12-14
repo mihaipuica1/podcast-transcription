@@ -1,1186 +1,1778 @@
 [
   {
     "transcript": "050.json",
-    "index": "050-01d028284a8f60c2.f32"
+    "index": "050-01d028284a8f60c2.f32",
+    "number": 50,
+    "title": "Maria Popovici și Mincu"
   },
   {
     "transcript": "051.json",
-    "index": "051-5ad78926c2ea7f86.f32"
+    "index": "051-5ad78926c2ea7f86.f32",
+    "number": 51,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "052.json",
-    "index": "052-33f8f3dcfaf27a43.f32"
+    "index": "052-33f8f3dcfaf27a43.f32",
+    "number": 52,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "053.json",
-    "index": "053-e2b745f4f8952fa0.f32"
+    "index": "053-e2b745f4f8952fa0.f32",
+    "number": 53,
+    "title": "Între showuri cu Teo, Vio și Costel | Invitat: Sergiu Floroaia"
   },
   {
     "transcript": "054.json",
-    "index": "054-914aed6590627a53.f32"
+    "index": "054-914aed6590627a53.f32",
+    "number": 54,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "055.json",
-    "index": "055-bfbe5d14b57a83b3.f32"
+    "index": "055-bfbe5d14b57a83b3.f32",
+    "number": 55,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "056.json",
-    "index": "056-b98218ced02a7350.f32"
+    "index": "056-b98218ced02a7350.f32",
+    "number": 56,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "057.json",
-    "index": "057-6b7cae3f580eb358.f32"
+    "index": "057-6b7cae3f580eb358.f32",
+    "number": 57,
+    "title": "Între showuri cu Teo, Vio și Costel | Invitat: Toma"
   },
   {
     "transcript": "058.json",
-    "index": "058-9d763c1cdf7269f3.f32"
+    "index": "058-9d763c1cdf7269f3.f32",
+    "number": 58,
+    "title": "Între showuri cu Teo, Vio și Costel (Geo, Victor si Marcel)"
   },
   {
     "transcript": "059.json",
-    "index": "059-5090371e1a980d30.f32"
+    "index": "059-5090371e1a980d30.f32",
+    "number": 59,
+    "title": "LIVE | Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "060.json",
-    "index": "060-f5fe06da5c2d9c0e.f32"
+    "index": "060-f5fe06da5c2d9c0e.f32",
+    "number": 60,
+    "title": "Între showuri cu Teo, Vio și Costel | Invitat: Alex Mocanu"
   },
   {
     "transcript": "061.json",
-    "index": "061-59ddbf18655a6637.f32"
+    "index": "061-59ddbf18655a6637.f32",
+    "number": 61,
+    "title": "Între showuri cu Teo, Vio și Costel | Invitați: Mincu și Maria Popovici"
   },
   {
     "transcript": "062.json",
-    "index": "062-6f516ceb1fbc4445.f32"
+    "index": "062-6f516ceb1fbc4445.f32",
+    "number": 62,
+    "title": "Între showuri cu Teo, Vio și Costel | Invitată: Tina"
   },
   {
     "transcript": "063.json",
-    "index": "063-6cb383b30f2b5d12.f32"
+    "index": "063-6cb383b30f2b5d12.f32",
+    "number": 63,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "064.json",
-    "index": "064-6bd95a4b7b4c6e1f.f32"
+    "index": "064-6bd95a4b7b4c6e1f.f32",
+    "number": 64,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "065.json",
-    "index": "065-0aa760071fbf55f6.f32"
+    "index": "065-0aa760071fbf55f6.f32",
+    "number": 65,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "066.json",
-    "index": "066-2f435dce59d51142.f32"
+    "index": "066-2f435dce59d51142.f32",
+    "number": 66,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "067.json",
-    "index": "067-e145bc3cacbaa43a.f32"
+    "index": "067-e145bc3cacbaa43a.f32",
+    "number": 67,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "068.json",
-    "index": "068-0812b12b6d288f31.f32"
+    "index": "068-0812b12b6d288f31.f32",
+    "number": 68,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "069.json",
-    "index": "069-fad475e6c811c0ed.f32"
+    "index": "069-fad475e6c811c0ed.f32",
+    "number": 69,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "070.json",
-    "index": "070-a2919514eab466f4.f32"
+    "index": "070-a2919514eab466f4.f32",
+    "number": 70,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "071.json",
-    "index": "071-535c5d9421d4502f.f32"
+    "index": "071-535c5d9421d4502f.f32",
+    "number": 71,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "072.json",
-    "index": "072-866dedd31ab8244d.f32"
+    "index": "072-866dedd31ab8244d.f32",
+    "number": 72,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "073.json",
-    "index": "073-1214b01477ff5d4a.f32"
+    "index": "073-1214b01477ff5d4a.f32",
+    "number": 73,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "074.json",
-    "index": "074-794e8f5951e69556.f32"
+    "index": "074-794e8f5951e69556.f32",
+    "number": 74,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "075.json",
-    "index": "075-79df8a71e4f2c2ec.f32"
+    "index": "075-79df8a71e4f2c2ec.f32",
+    "number": 75,
+    "title": "Între showuri cu Teo, Vio și Costel | Invitat: Alex Mocanu"
   },
   {
     "transcript": "081.json",
-    "index": "081-fec1fd5fc279b627.f32"
+    "index": "081-fec1fd5fc279b627.f32",
+    "number": 81,
+    "title": "Agresivitate si zodii cu Sorin Parcalab"
   },
   {
     "transcript": "082.json",
-    "index": "082-f26c6fcd8c65cddb.f32"
+    "index": "082-f26c6fcd8c65cddb.f32",
+    "number": 82,
+    "title": "Stand-up feminin si glumele cu Iisus"
   },
   {
     "transcript": "083.json",
-    "index": "083-eff310ddff1e990d.f32"
+    "index": "083-eff310ddff1e990d.f32",
+    "number": 83,
+    "title": "Bors cu scortisoara"
   },
   {
     "transcript": "084.json",
-    "index": "084-bce0253c5118acf3.f32"
+    "index": "084-bce0253c5118acf3.f32",
+    "number": 84,
+    "title": "S-a spart Costel"
   },
   {
     "transcript": "085.json",
-    "index": "085-fd4d2a460ec95a03.f32"
+    "index": "085-fd4d2a460ec95a03.f32",
+    "number": 85,
+    "title": "Titlul de Nea si Psihotrop (spoiler la Logan)"
   },
   {
     "transcript": "086.json",
-    "index": "086-ebd37a76bd773b1f.f32"
+    "index": "086-ebd37a76bd773b1f.f32",
+    "number": 86,
+    "title": "Poze de pe pachetele de țigări"
   },
   {
     "transcript": "087.json",
-    "index": "087-53849d7d6ecf9081.f32"
+    "index": "087-53849d7d6ecf9081.f32",
+    "number": 87,
+    "title": "Nu vreau sa mor la podcast"
   },
   {
     "transcript": "088.json",
-    "index": "088-be7829be649f4520.f32"
+    "index": "088-be7829be649f4520.f32",
+    "number": 88,
+    "title": "\"M-am cam plictisit de stand-up\""
   },
   {
     "transcript": "089.json",
-    "index": "089-14b4d4440b60b42f.f32"
+    "index": "089-14b4d4440b60b42f.f32",
+    "number": 89,
+    "title": "Nu ma mai las de stand-up | cu Deliric"
   },
   {
     "transcript": "090.json",
-    "index": "090-3aa44514e7829950.f32"
+    "index": "090-3aa44514e7829950.f32",
+    "number": 90,
+    "title": "Ghiseul.ro si turbulente"
   },
   {
     "transcript": "091.json",
-    "index": "091-8b6278bce2697e5c.f32"
+    "index": "091-8b6278bce2697e5c.f32",
+    "number": 91,
+    "title": "Vecinii si legatura de verdeata cu Alex Mocanu"
   },
   {
     "transcript": "092.json",
-    "index": "092-b4d66db317665b80.f32"
+    "index": "092-b4d66db317665b80.f32",
+    "number": 92,
+    "title": "Evolutia babei si tatuaje practice"
   },
   {
     "transcript": "093.json",
-    "index": "093-75cf28dc02b52004.f32"
+    "index": "093-75cf28dc02b52004.f32",
+    "number": 93,
+    "title": "Scurt si mediocru"
   },
   {
     "transcript": "094.json",
-    "index": "094-98079d3e96441887.f32"
+    "index": "094-98079d3e96441887.f32",
+    "number": 94,
+    "title": "Laba, spiritualitate si stiinta"
   },
   {
     "transcript": "095.json",
-    "index": "095-a27ac6d729e06d35.f32"
+    "index": "095-a27ac6d729e06d35.f32",
+    "number": 95,
+    "title": "Momentul de liniste si activistii de grasi"
   },
   {
     "transcript": "096.json",
-    "index": "096-6d86067a538f1833.f32"
+    "index": "096-6d86067a538f1833.f32",
+    "number": 96,
+    "title": "Cantareti si Vama Veche"
   },
   {
     "transcript": "097.json",
-    "index": "097-3bf7292d05fdb2b3.f32"
+    "index": "097-3bf7292d05fdb2b3.f32",
+    "number": 97,
+    "title": "Scoala si meciuri"
   },
   {
     "transcript": "098.json",
-    "index": "098-9b69e8aa844f6775.f32"
+    "index": "098-9b69e8aa844f6775.f32",
+    "number": 98,
+    "title": "\"El tic, eu tac\""
   },
   {
     "transcript": "099.json",
-    "index": "099-3d5ebe2292e7e429.f32"
+    "index": "099-3d5ebe2292e7e429.f32",
+    "number": 99,
+    "title": "Stiinta si mancare"
   },
   {
     "transcript": "100.json",
-    "index": "100-13c287ccb3450ed8.f32"
+    "index": "100-13c287ccb3450ed8.f32",
+    "number": 100,
+    "title": "Live in Club 99"
   },
   {
     "transcript": "101.json",
-    "index": "101-1c0eed4727da6b5f.f32"
+    "index": "101-1c0eed4727da6b5f.f32",
+    "number": 101,
+    "title": "TV si poker"
   },
   {
     "transcript": "102.json",
-    "index": "102-dd6b7f59805d6782.f32"
+    "index": "102-dd6b7f59805d6782.f32",
+    "number": 102,
+    "title": "Scandal cu antenele"
   },
   {
     "transcript": "103.json",
-    "index": "103-5ff2faa03a7ee3b2.f32"
+    "index": "103-5ff2faa03a7ee3b2.f32",
+    "number": 103,
+    "title": "Bautura si Finlanda cu Toma"
   },
   {
     "transcript": "104.json",
-    "index": "104-01be475db30be6a3.f32"
+    "index": "104-01be475db30be6a3.f32",
+    "number": 104,
+    "title": "Asitaru de pe Tarnave cu Alex Mocanu"
   },
   {
     "transcript": "105.json",
-    "index": "105-df45ba7b4e91685c.f32"
+    "index": "105-df45ba7b4e91685c.f32",
+    "number": 105,
+    "title": "Malahie si Boureanu cu Sorin Parcalab"
   },
   {
     "transcript": "106.json",
-    "index": "106-e3ba00d06a0dfa68.f32"
+    "index": "106-e3ba00d06a0dfa68.f32",
+    "number": 106,
+    "title": "cu Mocanu, Toma si Ciobanu"
   },
   {
     "transcript": "107.json",
-    "index": "107-b37cc553dde36589.f32"
+    "index": "107-b37cc553dde36589.f32",
+    "number": 107,
+    "title": "The Magician Mehelem with Toma"
   },
   {
     "transcript": "108.json",
-    "index": "108-57d6c7546313be86.f32"
+    "index": "108-57d6c7546313be86.f32",
+    "number": 108,
+    "title": "Bucuresti si violenta domestica cu Alex Mocanu"
   },
   {
     "transcript": "109.json",
-    "index": "109-e74246f3356e2a5f.f32"
+    "index": "109-e74246f3356e2a5f.f32",
+    "number": 109,
+    "title": "Mare homofob in sat cu Radu Bucalae si Mocanu"
   },
   {
     "transcript": "110.json",
-    "index": "110-721fcc5f097ed889.f32"
+    "index": "110-721fcc5f097ed889.f32",
+    "number": 110,
+    "title": "Epsilon si porumbei cu Toma si Mocanu"
   },
   {
     "transcript": "111.json",
-    "index": "111-67da7cac525c41b5.f32"
+    "index": "111-67da7cac525c41b5.f32",
+    "number": 111,
+    "title": "Misogini cu Sergiu Mirica si Victor Bara"
   },
   {
     "transcript": "112.json",
-    "index": "112-ed39354e652e211a.f32"
+    "index": "112-ed39354e652e211a.f32",
+    "number": 112,
+    "title": "COSTEL IS BACK"
   },
   {
     "transcript": "113.json",
-    "index": "113-891808ea1fa4d71f.f32"
+    "index": "113-891808ea1fa4d71f.f32",
+    "number": 113,
+    "title": "Costel fights with Vio"
   },
   {
     "transcript": "114.json",
-    "index": "114-1bf79d12754c72b5.f32"
+    "index": "114-1bf79d12754c72b5.f32",
+    "number": 114,
+    "title": "Aranjam foile cu Vlad Dobrescu"
   },
   {
     "transcript": "115a.json",
-    "index": "115a-8fdd4b7053c59b11.f32"
+    "index": "115a-8fdd4b7053c59b11.f32",
+    "number": "115a",
+    "title": "Multi ani traiasca in engleza"
   },
   {
     "transcript": "115b.json",
-    "index": "115b-e08050f83fce20b5.f32"
+    "index": "115b-e08050f83fce20b5.f32",
+    "number": "115b",
+    "title": "Unde esti tu, Tepes Doamne?!"
   },
   {
     "transcript": "116.json",
-    "index": "116-2785830aa6361e3c.f32"
+    "index": "116-2785830aa6361e3c.f32",
+    "number": 116,
+    "title": "Recenzii la tarfe"
   },
   {
     "transcript": "117.json",
-    "index": "117-e559facb514e3967.f32"
+    "index": "117-e559facb514e3967.f32",
+    "number": 117,
+    "title": "Ultimul podcast cu Teo"
   },
   {
     "transcript": "118.json",
-    "index": "118-409156c9a2bf720b.f32"
+    "index": "118-409156c9a2bf720b.f32",
+    "number": 118,
+    "title": "Relatii si succes cu Alex Mocanu"
   },
   {
     "transcript": "119.json",
-    "index": "119-78302ab2be09db36.f32"
+    "index": "119-78302ab2be09db36.f32",
+    "number": 119,
+    "title": "Politica si sexualitate cu Sorin Parcalab"
   },
   {
     "transcript": "120.json",
-    "index": "120-f0fd3270e7536cbf.f32"
+    "index": "120-f0fd3270e7536cbf.f32",
+    "number": 120,
+    "title": "Fara bani dar cu prieteni cu Micutzu'"
   },
   {
     "transcript": "121.json",
-    "index": "121-cf2d14adac5d9d99.f32"
+    "index": "121-cf2d14adac5d9d99.f32",
+    "number": 121,
+    "title": "Cum să divorțezi corect"
   },
   {
     "transcript": "122.json",
-    "index": "122-40fa0257800eacde.f32"
+    "index": "122-40fa0257800eacde.f32",
+    "number": 122,
+    "title": "Beluga si caviar"
   },
   {
     "transcript": "123.json",
-    "index": "123-5826311cf152e6a3.f32"
+    "index": "123-5826311cf152e6a3.f32",
+    "number": 123,
+    "title": "Masini de golani"
   },
   {
     "transcript": "124.json",
-    "index": "124-7bcccce6fef85748.f32"
+    "index": "124-7bcccce6fef85748.f32",
+    "number": 124,
+    "title": "Despre ce vorbim"
   },
   {
     "transcript": "125.json",
-    "index": "125-d31443d7f676cf91.f32"
+    "index": "125-d31443d7f676cf91.f32",
+    "number": 125,
+    "title": "NCDBM cu Mocanu"
   },
   {
     "transcript": "126.json",
-    "index": "126-ce76a71d348990d7.f32"
+    "index": "126-ce76a71d348990d7.f32",
+    "number": 126,
+    "title": "Turneu in Europa cu Calin Cretu"
   },
   {
     "transcript": "127.json",
-    "index": "127-e0fbb24de28cc02c.f32"
+    "index": "127-e0fbb24de28cc02c.f32",
+    "number": 127,
+    "title": "Sushi cu Lu-K Beats (Satra BENZ)"
   },
   {
     "transcript": "128.json",
-    "index": "128-5c50c8fe5b2bfc63.f32"
+    "index": "128-5c50c8fe5b2bfc63.f32",
+    "number": 128,
+    "title": "Toti avem o viata esuata"
   },
   {
     "transcript": "129.json",
-    "index": "129-bbea65caef774045.f32"
+    "index": "129-bbea65caef774045.f32",
+    "number": 129,
+    "title": "Autoritatea Nationala de Comedianti Incepatori"
   },
   {
     "transcript": "130.json",
-    "index": "130-12a18449ece55ca2.f32"
+    "index": "130-12a18449ece55ca2.f32",
+    "number": 130,
+    "title": "Concursul Sushi Garden"
   },
   {
     "transcript": "131.json",
-    "index": "131-eb2df1cf33457a05.f32"
+    "index": "131-eb2df1cf33457a05.f32",
+    "number": 131,
+    "title": "Standupshop.ro"
   },
   {
     "transcript": "132.json",
-    "index": "132-007efb60a9c6f3db.f32"
+    "index": "132-007efb60a9c6f3db.f32",
+    "number": 132,
+    "title": "Always on cu Alex Mocanu"
   },
   {
     "transcript": "133.json",
-    "index": "133-02eb1d9d7bce79e1.f32"
+    "index": "133-02eb1d9d7bce79e1.f32",
+    "number": 133,
+    "title": "Costalpenko"
   },
   {
     "transcript": "134.json",
-    "index": "134-6839e0cc53ad42ce.f32"
+    "index": "134-6839e0cc53ad42ce.f32",
+    "number": 134,
+    "title": "Dublin"
   },
   {
     "transcript": "135.json",
-    "index": "135-01cc3fcdf4cd6f6c.f32"
+    "index": "135-01cc3fcdf4cd6f6c.f32",
+    "number": 135,
+    "title": "Manchester"
   },
   {
     "transcript": "136.json",
-    "index": "136-164ca050182823f0.f32"
+    "index": "136-164ca050182823f0.f32",
+    "number": 136,
+    "title": "Londra"
   },
   {
     "transcript": "137.json",
-    "index": "137-704956b5783cf849.f32"
+    "index": "137-704956b5783cf849.f32",
+    "number": 137,
+    "title": "#metoo"
   },
   {
     "transcript": "138.json",
-    "index": "138-54e273cec1891fa9.f32"
+    "index": "138-54e273cec1891fa9.f32",
+    "number": 138,
+    "title": "Povestea mea"
   },
   {
     "transcript": "139.json",
-    "index": "139-71597340186e4c64.f32"
+    "index": "139-71597340186e4c64.f32",
+    "number": 139,
+    "title": "Paris"
   },
   {
     "transcript": "140.json",
-    "index": "140-3484690464fd4b3a.f32"
+    "index": "140-3484690464fd4b3a.f32",
+    "number": 140,
+    "title": "In doi"
   },
   {
     "transcript": "141.json",
-    "index": "141-c547ad04efe27e09.f32"
+    "index": "141-c547ad04efe27e09.f32",
+    "number": 141,
+    "title": "Probabil cel mai lung podcast"
   },
   {
     "transcript": "142.json",
-    "index": "142-4bf8c0a382fa6361.f32"
+    "index": "142-4bf8c0a382fa6361.f32",
+    "number": 142,
+    "title": "Ce-ai facut, Louie?"
   },
   {
     "transcript": "143.json",
-    "index": "143-e236a26ec4eb6c07.f32"
+    "index": "143-e236a26ec4eb6c07.f32",
+    "number": 143,
+    "title": "De 10 ani de neinvins"
   },
   {
     "transcript": "144.json",
-    "index": "144-571524f84b2585fd.f32"
+    "index": "144-571524f84b2585fd.f32",
+    "number": 144,
+    "title": "Futai decent"
   },
   {
     "transcript": "145.json",
-    "index": "145-83b0df59d91ce8b4.f32"
+    "index": "145-83b0df59d91ce8b4.f32",
+    "number": 145,
+    "title": "Unicef vs. Punkeri"
   },
   {
     "transcript": "146.json",
-    "index": "146-c3e088f50b524c00.f32"
+    "index": "146-c3e088f50b524c00.f32",
+    "number": 146,
+    "title": "Turbosuflante și Testoase Ninja"
   },
   {
     "transcript": "147.json",
-    "index": "147-e07f95d8fb068591.f32"
+    "index": "147-e07f95d8fb068591.f32",
+    "number": 147,
+    "title": "Zile de nastere si rasfat cu Mocanu"
   },
   {
     "transcript": "148.json",
-    "index": "148-03c4508f96838b49.f32"
+    "index": "148-03c4508f96838b49.f32",
+    "number": 148,
+    "title": "Nimeni, niciodata, nicaieri"
   },
   {
     "transcript": "149.json",
-    "index": "149-85f56c492abb56b6.f32"
+    "index": "149-85f56c492abb56b6.f32",
+    "number": 149,
+    "title": "O mie de digilioane"
   },
   {
     "transcript": "150.json",
-    "index": "150-6d67cbde68027046.f32"
+    "index": "150-6d67cbde68027046.f32",
+    "number": 150,
+    "title": "Ce porcărie de podcast"
   },
   {
     "transcript": "151.json",
-    "index": "151-0b6fdc4af7233d34.f32"
+    "index": "151-0b6fdc4af7233d34.f32",
+    "number": 151,
+    "title": "Inceputul stand-up-ului cu Iulian Postelnicu"
   },
   {
     "transcript": "152.json",
-    "index": "152-688c5fe28cb2a101.f32"
+    "index": "152-688c5fe28cb2a101.f32",
+    "number": 152,
+    "title": "Craciunul cu Sorin si Natanticu"
   },
   {
     "transcript": "153.json",
-    "index": "153-06eb604496e6581e.f32"
+    "index": "153-06eb604496e6581e.f32",
+    "number": 153,
+    "title": "LIVE la Club 99"
   },
   {
     "transcript": "154.json",
-    "index": "154-e5576fd61c58b9fc.f32"
+    "index": "154-e5576fd61c58b9fc.f32",
+    "number": 154,
+    "title": "Natanticu se întoarce"
   },
   {
     "transcript": "155.json",
-    "index": "155-98249b20be0d96b3.f32"
+    "index": "155-98249b20be0d96b3.f32",
+    "number": 155,
+    "title": "Aspirina bogatului cu Pitici Gratis"
   },
   {
     "transcript": "156.json",
-    "index": "156-1bd06e65209d5c86.f32"
+    "index": "156-1bd06e65209d5c86.f32",
+    "number": 156,
+    "title": "Elocinta si ebrietate cu DOC"
   },
   {
     "transcript": "157.json",
-    "index": "157-5415a2476b8e0c2d.f32"
+    "index": "157-5415a2476b8e0c2d.f32",
+    "number": 157,
+    "title": "Copii si Bitcoin cu Alex Mocanu"
   },
   {
     "transcript": "158.json",
-    "index": "158-d5a5bf5bec3cb1ea.f32"
+    "index": "158-d5a5bf5bec3cb1ea.f32",
+    "number": 158,
+    "title": "Cele 177 de pacate cu Radu Isac"
   },
   {
     "transcript": "159.json",
-    "index": "159-45712c40503823ee.f32"
+    "index": "159-45712c40503823ee.f32",
+    "number": 159,
+    "title": "\"Mars ma la guvern!\""
   },
   {
     "transcript": "160.json",
-    "index": "160-55a2203c20f67540.f32"
+    "index": "160-55a2203c20f67540.f32",
+    "number": 160,
+    "title": "Politica si Jucarii"
   },
   {
     "transcript": "161.json",
-    "index": "161-3fcbe6197b984904.f32"
+    "index": "161-3fcbe6197b984904.f32",
+    "number": 161,
+    "title": "Cum sa indoi lumina"
   },
   {
     "transcript": "162.json",
-    "index": "162-2388dc80969ac35e.f32"
+    "index": "162-2388dc80969ac35e.f32",
+    "number": 162,
+    "title": "Vicii si Seriale cu BRomania"
   },
   {
     "transcript": "163.json",
-    "index": "163-8b7aa5d20a4786cc.f32"
+    "index": "163-8b7aa5d20a4786cc.f32",
+    "number": 163,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "164.json",
-    "index": "164-d405ab95b0e25ec3.f32"
+    "index": "164-d405ab95b0e25ec3.f32",
+    "number": 164,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "165.json",
-    "index": "165-9927f4ade50bc757.f32"
+    "index": "165-9927f4ade50bc757.f32",
+    "number": 165,
+    "title": "Sare CD-ul! cu Deliric"
   },
   {
     "transcript": "166.json",
-    "index": "166-d67c40208573daad.f32"
+    "index": "166-d67c40208573daad.f32",
+    "number": 166,
+    "title": "Scoala si joaca cu Macanache"
   },
   {
     "transcript": "167.json",
-    "index": "167-4727c7cdd733cb8a.f32"
+    "index": "167-4727c7cdd733cb8a.f32",
+    "number": 167,
+    "title": "Stand-up si vise"
   },
   {
     "transcript": "168.json",
-    "index": "168-d449eb28a30608d2.f32"
+    "index": "168-d449eb28a30608d2.f32",
+    "number": 168,
+    "title": "Ne luam un Damas"
   },
   {
     "transcript": "169.json",
-    "index": "169-a3a74a7d58da3e01.f32"
+    "index": "169-a3a74a7d58da3e01.f32",
+    "number": 169,
+    "title": "Costel președinte!"
   },
   {
     "transcript": "170.json",
-    "index": "170-5eba2770c6740ba1.f32"
+    "index": "170-5eba2770c6740ba1.f32",
+    "number": 170,
+    "title": "Judah Friedlander la Club 99"
   },
   {
     "transcript": "172.json",
-    "index": "172-1e134fafb949424b.f32"
+    "index": "172-1e134fafb949424b.f32",
+    "number": 172,
+    "title": "Cu Raul si Babliuc"
   },
   {
     "transcript": "173.json",
-    "index": "173-c172ac858f50770d.f32"
+    "index": "173-c172ac858f50770d.f32",
+    "number": 173,
+    "title": "LIVE la Timisoara"
   },
   {
     "transcript": "174.json",
-    "index": "174-92565f4127fcea9a.f32"
+    "index": "174-92565f4127fcea9a.f32",
+    "number": 174,
+    "title": "Cu Silviu Gherman"
   },
   {
     "transcript": "175.json",
-    "index": "175-40d7416ae7f345d9.f32"
+    "index": "175-40d7416ae7f345d9.f32",
+    "number": 175,
+    "title": "Show-uri si cadouri"
   },
   {
     "transcript": "176.json",
-    "index": "176-5c5e7d887a1af034.f32"
+    "index": "176-5c5e7d887a1af034.f32",
+    "number": 176,
+    "title": "LIVE la Brasov"
   },
   {
     "transcript": "177.json",
-    "index": "177-fc03ecdf1bf24617.f32"
+    "index": "177-fc03ecdf1bf24617.f32",
+    "number": 177,
+    "title": "Cel mai relaxant spectacol de comedie"
   },
   {
     "transcript": "178.json",
-    "index": "178-dcba6c6512333900.f32"
+    "index": "178-dcba6c6512333900.f32",
+    "number": 178,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "179.json",
-    "index": "179-718c2860e4a4fb05.f32"
+    "index": "179-718c2860e4a4fb05.f32",
+    "number": 179,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "180.json",
-    "index": "180-cc2a3e87bea35df0.f32"
+    "index": "180-cc2a3e87bea35df0.f32",
+    "number": 180,
+    "title": "Glume de la Roman cu Alex Mocanu"
   },
   {
     "transcript": "181.json",
-    "index": "181-aa4c3881ff3b8dde.f32"
+    "index": "181-aa4c3881ff3b8dde.f32",
+    "number": 181,
+    "title": "Say hello to my average friend"
   },
   {
     "transcript": "182.json",
-    "index": "182-c21cb117ef6cacbd.f32"
+    "index": "182-c21cb117ef6cacbd.f32",
+    "number": 182,
+    "title": "Best episode ever"
   },
   {
     "transcript": "183.json",
-    "index": "183-ec5126b83b6ea909.f32"
+    "index": "183-ec5126b83b6ea909.f32",
+    "number": 183,
+    "title": "Furnici si metal cu Catalin Babliuc"
   },
   {
     "transcript": "184.json",
-    "index": "184-f2116ec5476654e9.f32"
+    "index": "184-f2116ec5476654e9.f32",
+    "number": 184,
+    "title": "Nici un minut de cacat"
   },
   {
     "transcript": "185.json",
-    "index": "185-af75180c027aceea.f32"
+    "index": "185-af75180c027aceea.f32",
+    "number": 185,
+    "title": "Super p!*d@ stupid f#t*t@ by two tricksters"
   },
   {
     "transcript": "186.json",
-    "index": "186-994587ed99ba2684.f32"
+    "index": "186-994587ed99ba2684.f32",
+    "number": 186,
+    "title": "Cel mai bun titlu"
   },
   {
     "transcript": "187.json",
-    "index": "187-0b4b343824cb9aa9.f32"
+    "index": "187-0b4b343824cb9aa9.f32",
+    "number": 187,
+    "title": "Cati BANI are Costel?!"
   },
   {
     "transcript": "188.json",
-    "index": "188-0cb110afcb1ad594.f32"
+    "index": "188-0cb110afcb1ad594.f32",
+    "number": 188,
+    "title": "Unboxing Nokia 3310 cu Mincu"
   },
   {
     "transcript": "189.json",
-    "index": "189-a834e52c5912a351.f32"
+    "index": "189-a834e52c5912a351.f32",
+    "number": 189,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "190.json",
-    "index": "190-dc9b0a1b02b8a2b7.f32"
+    "index": "190-dc9b0a1b02b8a2b7.f32",
+    "number": 190,
+    "title": "Prin rotatie"
   },
   {
     "transcript": "191.json",
-    "index": "191-20fb056f19f46d35.f32"
+    "index": "191-20fb056f19f46d35.f32",
+    "number": 191,
+    "title": "Cel mai smecher om"
   },
   {
     "transcript": "192.json",
-    "index": "192-b69f4818696c97ae.f32"
+    "index": "192-b69f4818696c97ae.f32",
+    "number": 192,
+    "title": "Accepti provocarea?!"
   },
   {
     "transcript": "193.json",
-    "index": "193-cdb60eeaa78ec33c.f32"
+    "index": "193-cdb60eeaa78ec33c.f32",
+    "number": 193,
+    "title": "Niste lucruri cu Ionut Bodonea"
   },
   {
     "transcript": "194.json",
-    "index": "194-62d839bad53dbba0.f32"
+    "index": "194-62d839bad53dbba0.f32",
+    "number": 194,
+    "title": "Amor nebun pe mIRC cu Alex Mocanu"
   },
   {
     "transcript": "195.json",
-    "index": "195-aaed35eba1b624f0.f32"
+    "index": "195-aaed35eba1b624f0.f32",
+    "number": 195,
+    "title": "cu Alex Mocanu"
   },
   {
     "transcript": "196.json",
-    "index": "196-21fd64c1ea4826e5.f32"
+    "index": "196-21fd64c1ea4826e5.f32",
+    "number": 196,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "197.json",
-    "index": "197-8a55610c50ef4860.f32"
+    "index": "197-8a55610c50ef4860.f32",
+    "number": 197,
+    "title": "cu Toma si Natanticu"
   },
   {
     "transcript": "198.json",
-    "index": "198-732bc3fc86496b38.f32"
+    "index": "198-732bc3fc86496b38.f32",
+    "number": 198,
+    "title": "Oameni pe care-i admiram cu Sergiu si Mocanu"
   },
   {
     "transcript": "199.json",
-    "index": "199-31fc07e4ee352e52.f32"
+    "index": "199-31fc07e4ee352e52.f32",
+    "number": 199,
+    "title": "Pasari inauntru cu Maria si Mincu"
   },
   {
     "transcript": "200.json",
-    "index": "200-12afa05d6751ae76.f32"
+    "index": "200-12afa05d6751ae76.f32",
+    "number": 200,
+    "title": "Maraton de podcast"
   },
   {
     "transcript": "201.json",
-    "index": "201-4e5365abdbd71c96.f32"
+    "index": "201-4e5365abdbd71c96.f32",
+    "number": 201,
+    "title": "Revenirea"
   },
   {
     "transcript": "202.json",
-    "index": "202-7e9860405864ad22.f32"
+    "index": "202-7e9860405864ad22.f32",
+    "number": 202,
+    "title": "Ia-ma in brate si baga-ma in spectacol"
   },
   {
     "transcript": "203.json",
-    "index": "203-824b3b3351acdbce.f32"
+    "index": "203-824b3b3351acdbce.f32",
+    "number": 203,
+    "title": "Eminem si legale"
   },
   {
     "transcript": "204.json",
-    "index": "204-fcee191fe48d5a31.f32"
+    "index": "204-fcee191fe48d5a31.f32",
+    "number": 204,
+    "title": "Barber shop si chinezi"
   },
   {
     "transcript": "205.json",
-    "index": "205-9d022c04bcefb92e.f32"
+    "index": "205-9d022c04bcefb92e.f32",
+    "number": 205,
+    "title": "Cum se pronunta Quechua"
   },
   {
     "transcript": "206.json",
-    "index": "206-86b9076d4ff117af.f32"
+    "index": "206-86b9076d4ff117af.f32",
+    "number": 206,
+    "title": "Tu vorbesti singur ca prostul aicea?"
   },
   {
     "transcript": "207.json",
-    "index": "207-0113ab7e16e9fa4d.f32"
+    "index": "207-0113ab7e16e9fa4d.f32",
+    "number": 207,
+    "title": "Referendum cu Raul Gheba"
   },
   {
     "transcript": "208.json",
-    "index": "208-9a58b4034f8c711b.f32"
+    "index": "208-9a58b4034f8c711b.f32",
+    "number": 208,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "209.json",
-    "index": "209-a7cf8cc268653a37.f32"
+    "index": "209-a7cf8cc268653a37.f32",
+    "number": 209,
+    "title": "Comunism in stand-up"
   },
   {
     "transcript": "210.json",
-    "index": "210-ec584ce3b875ece1.f32"
+    "index": "210-ec584ce3b875ece1.f32",
+    "number": 210,
+    "title": "Muzică și cichi cichi cu Smiley"
   },
   {
     "transcript": "211.json",
-    "index": "211-9b53bb47a8a7806b.f32"
+    "index": "211-9b53bb47a8a7806b.f32",
+    "number": 211,
+    "title": "Yo, motherf*cker, i'm a flower! cu Daniel Sloss si Kai Humphries"
   },
   {
     "transcript": "212.json",
-    "index": "212-cd28174674135b0b.f32"
+    "index": "212-cd28174674135b0b.f32",
+    "number": 212,
+    "title": "Părinți frumoși, copii urâți cu Andrei Ciobanu"
   },
   {
     "transcript": "213.json",
-    "index": "213-3341130c42a7a092.f32"
+    "index": "213-3341130c42a7a092.f32",
+    "number": 213,
+    "title": "Frici cu Raul Gheba"
   },
   {
     "transcript": "214.json",
-    "index": "214-bd95a1fda5ba177b.f32"
+    "index": "214-bd95a1fda5ba177b.f32",
+    "number": 214,
+    "title": "Se apuca Adrian Nicolae de stand-up?"
   },
   {
     "transcript": "215.json",
-    "index": "215-a5e8d3d872c5d149.f32"
+    "index": "215-a5e8d3d872c5d149.f32",
+    "number": 215,
+    "title": "Adevărul cutremurător despre realitatea virtuală"
   },
   {
     "transcript": "216.json",
-    "index": "216-1c444d580749bfca.f32"
+    "index": "216-1c444d580749bfca.f32",
+    "number": 216,
+    "title": "Sunt podcasturile degeaba?"
   },
   {
     "transcript": "217.json",
-    "index": "217-a6f73497ba7c8f35.f32"
+    "index": "217-a6f73497ba7c8f35.f32",
+    "number": 217,
+    "title": "Bohemian Rapsody și dușul asistat"
   },
   {
     "transcript": "218.json",
-    "index": "218-18864794c1fd1694.f32"
+    "index": "218-18864794c1fd1694.f32",
+    "number": 218,
+    "title": "Leanu-i lean și ofranda de la bunici"
   },
   {
     "transcript": "219.json",
-    "index": "219-8405f7c2d5fbfe7c.f32"
+    "index": "219-8405f7c2d5fbfe7c.f32",
+    "number": 219,
+    "title": "Săptămâna comediei la Lidl"
   },
   {
     "transcript": "220.json",
-    "index": "220-a65670d0fd5044f4.f32"
+    "index": "220-a65670d0fd5044f4.f32",
+    "number": 220,
+    "title": "Stand-up pentru copii"
   },
   {
     "transcript": "221.json",
-    "index": "221-c32ce3b1482d38fa.f32"
+    "index": "221-c32ce3b1482d38fa.f32",
+    "number": 221,
+    "title": "COSTEL ASCULTĂ!"
   },
   {
     "transcript": "222.json",
-    "index": "222-b48be68d6f6f9f31.f32"
+    "index": "222-b48be68d6f6f9f31.f32",
+    "number": 222,
+    "title": "Pomana headset-ului cu Mincu"
   },
   {
     "transcript": "223.json",
-    "index": "223-a50a4921f19db968.f32"
+    "index": "223-a50a4921f19db968.f32",
+    "number": 223,
+    "title": "Sindicatul stand-up-ului cu Sergiu"
   },
   {
     "transcript": "224.json",
-    "index": "224-4d5bd1f584c1178e.f32"
+    "index": "224-4d5bd1f584c1178e.f32",
+    "number": 224,
+    "title": "De unde a venit numele Club 99"
   },
   {
     "transcript": "225.json",
-    "index": "225-ffbe3aca6b182d90.f32"
+    "index": "225-ffbe3aca6b182d90.f32",
+    "number": 225,
+    "title": "Bărbat în casă"
   },
   {
     "transcript": "226.json",
-    "index": "226-93bce41af844c867.f32"
+    "index": "226-93bce41af844c867.f32",
+    "number": 226,
+    "title": "Oana"
   },
   {
     "transcript": "227.json",
-    "index": "227-466d58813c8882e8.f32"
+    "index": "227-466d58813c8882e8.f32",
+    "number": 227,
+    "title": "Între showuri cu Teo Vio și Costel"
   },
   {
     "transcript": "228.json",
-    "index": "228-19b6092efa849b3c.f32"
+    "index": "228-19b6092efa849b3c.f32",
+    "number": 228,
+    "title": "La multi ani, 2019!"
   },
   {
     "transcript": "229.json",
-    "index": "229-192ca6140d771c8b.f32"
+    "index": "229-192ca6140d771c8b.f32",
+    "number": 229,
+    "title": "Copii și prieteni"
   },
   {
     "transcript": "230.json",
-    "index": "230-785c629b4424f7ef.f32"
+    "index": "230-785c629b4424f7ef.f32",
+    "number": 230,
+    "title": "Scandaluri și tradiții"
   },
   {
     "transcript": "231.json",
-    "index": "231-19a68d7683a59b87.f32"
+    "index": "231-19a68d7683a59b87.f32",
+    "number": 231,
+    "title": "Cine se uită cu jind la Raul Gheba?"
   },
   {
     "transcript": "232.json",
-    "index": "232-e0c79e4ebd69b2f7.f32"
+    "index": "232-e0c79e4ebd69b2f7.f32",
+    "number": 232,
+    "title": "M#!&-cur-cur-kick cu Dan Badea"
   },
   {
     "transcript": "233.json",
-    "index": "233-1516deef49ea5b7d.f32"
+    "index": "233-1516deef49ea5b7d.f32",
+    "number": 233,
+    "title": "Tablă polară cu Grasu XXL"
   },
   {
     "transcript": "234.json",
-    "index": "234-fc5611561226b0ca.f32"
+    "index": "234-fc5611561226b0ca.f32",
+    "number": 234,
+    "title": "Sala Palatului - 16 Februarie"
   },
   {
     "transcript": "235.json",
-    "index": "235-42c7605aeb3ee61b.f32"
+    "index": "235-42c7605aeb3ee61b.f32",
+    "number": 235,
+    "title": "Bărbați frumoși, femei bune"
   },
   {
     "transcript": "236.json",
-    "index": "236-b4dcea1f591b3819.f32"
+    "index": "236-b4dcea1f591b3819.f32",
+    "number": 236,
+    "title": "LIVE cu patreonii in Club 99"
   },
   {
     "transcript": "237.json",
-    "index": "237-2b5fcd631bb65370.f32"
+    "index": "237-2b5fcd631bb65370.f32",
+    "number": 237,
+    "title": "Chelneri cu atitudine cu Vlad Dobrescu"
   },
   {
     "transcript": "238.json",
-    "index": "238-fe1716a1a8a75c1b.f32"
+    "index": "238-fe1716a1a8a75c1b.f32",
+    "number": 238,
+    "title": "Stand up și orgoliu"
   },
   {
     "transcript": "239.json",
-    "index": "239-1344e508cf7c9db9.f32"
+    "index": "239-1344e508cf7c9db9.f32",
+    "number": 239,
+    "title": "Intre showuri cu Teo Vio si Costel"
   },
   {
     "transcript": "240.json",
-    "index": "240-f73aa038c5452ef7.f32"
+    "index": "240-f73aa038c5452ef7.f32",
+    "number": 240,
+    "title": "Cifrele sunt doar un număr"
   },
   {
     "transcript": "241.json",
-    "index": "241-a825b39b32e665fd.f32"
+    "index": "241-a825b39b32e665fd.f32",
+    "number": 241,
+    "title": "Ștefan de los Muertos"
   },
   {
     "transcript": "242.json",
-    "index": "242-384921f2369a0db8.f32"
+    "index": "242-384921f2369a0db8.f32",
+    "number": 242,
+    "title": "Nu mai vă claxonaț cu Mocanu"
   },
   {
     "transcript": "243.json",
-    "index": "243-760d1cd3ac223f9d.f32"
+    "index": "243-760d1cd3ac223f9d.f32",
+    "number": 243,
+    "title": "Agățăm femei cu Mircea Bravo"
   },
   {
     "transcript": "244.json",
-    "index": "244-54d7dec6aa2bfdf7.f32"
+    "index": "244-54d7dec6aa2bfdf7.f32",
+    "number": 244,
+    "title": "Între showuri fără Teo, Vio și Costel"
   },
   {
     "transcript": "245.json",
-    "index": "245-5b56d9e4a7b24f48.f32"
+    "index": "245-5b56d9e4a7b24f48.f32",
+    "number": 245,
+    "title": "O încercare de Q&A"
   },
   {
     "transcript": "246.json",
-    "index": "246-55c3a294402d84ee.f32"
+    "index": "246-55c3a294402d84ee.f32",
+    "number": 246,
+    "title": "cu \"The Sonic Taste\""
   },
   {
     "transcript": "247.json",
-    "index": "247-1385ab9174324206.f32"
+    "index": "247-1385ab9174324206.f32",
+    "number": 247,
+    "title": "Scuipatul"
   },
   {
     "transcript": "248.json",
-    "index": "248-9a69a3fed40b7f15.f32"
+    "index": "248-9a69a3fed40b7f15.f32",
+    "number": 248,
+    "title": "Mașini și seriale"
   },
   {
     "transcript": "249.json",
-    "index": "249-298105bf15d26455.f32"
+    "index": "249-298105bf15d26455.f32",
+    "number": 249,
+    "title": "Influențări mari"
   },
   {
     "transcript": "250.json",
-    "index": "250-85a83f714ad45629.f32"
+    "index": "250-85a83f714ad45629.f32",
+    "number": 250,
+    "title": "Fascinant"
   },
   {
     "transcript": "251.json",
-    "index": "251-31690e40cd2abedf.f32"
+    "index": "251-31690e40cd2abedf.f32",
+    "number": 251,
+    "title": "Pe Angliea"
   },
   {
     "transcript": "252.json",
-    "index": "252-12cd87eec7581a6e.f32"
+    "index": "252-12cd87eec7581a6e.f32",
+    "number": 252,
+    "title": "PăREri aPrInSE"
   },
   {
     "transcript": "253.json",
-    "index": "253-a29b7a1c250e5121.f32"
+    "index": "253-a29b7a1c250e5121.f32",
+    "number": 253,
+    "title": "Ne vedem jos"
   },
   {
     "transcript": "254.json",
-    "index": "254-315a32b25661dcf5.f32"
+    "index": "254-315a32b25661dcf5.f32",
+    "number": 254,
+    "title": "Jandarmi și broderie cu Mincu, Maria și Macanache"
   },
   {
     "transcript": "255.json",
-    "index": "255-8faff1aeff0e1c78.f32"
+    "index": "255-8faff1aeff0e1c78.f32",
+    "number": 255,
+    "title": "Între showuri cu Teo Vio și Costel"
   },
   {
     "transcript": "256.json",
-    "index": "256-bca775983accfe37.f32"
+    "index": "256-bca775983accfe37.f32",
+    "number": 256,
+    "title": "Muzică pe triciroabă"
   },
   {
     "transcript": "257.json",
-    "index": "257-2a821a545c0f1020.f32"
+    "index": "257-2a821a545c0f1020.f32",
+    "number": 257,
+    "title": "Râuri de hashtag-uri cu Raul"
   },
   {
     "transcript": "258.json",
-    "index": "258-42cd68a6342d9d94.f32"
+    "index": "258-42cd68a6342d9d94.f32",
+    "number": 258,
+    "title": "Împușcă-mă!"
   },
   {
     "transcript": "259.json",
-    "index": "259-0a02248e165dc871.f32"
+    "index": "259-0a02248e165dc871.f32",
+    "number": 259,
+    "title": "Între showuri cu Dan Badea, Mocanu și Drăcea"
   },
   {
     "transcript": "260.json",
-    "index": "260-c49b8d789cb85fbb.f32"
+    "index": "260-c49b8d789cb85fbb.f32",
+    "number": 260,
+    "title": "Pălincă și păreri la Cluj"
   },
   {
     "transcript": "261.json",
-    "index": "261-b8897548d69f876d.f32"
+    "index": "261-b8897548d69f876d.f32",
+    "number": 261,
+    "title": "Game of Thrones și iUmor cu Mocanu"
   },
   {
     "transcript": "262.json",
-    "index": "262-0911004bde12393e.f32"
+    "index": "262-0911004bde12393e.f32",
+    "number": 262,
+    "title": "Felicitări PSD!"
   },
   {
     "transcript": "263.json",
-    "index": "263-c6c0c70e6b7883c5.f32"
+    "index": "263-c6c0c70e6b7883c5.f32",
+    "number": 263,
+    "title": "Hipsteri și vacanțe"
   },
   {
     "transcript": "264.json",
-    "index": "264-dbc8436662928d38.f32"
+    "index": "264-dbc8436662928d38.f32",
+    "number": 264,
+    "title": "Reciclare și Chernobyl"
   },
   {
     "transcript": "265.json",
-    "index": "265-82474ac52d2bdda5.f32"
+    "index": "265-82474ac52d2bdda5.f32",
+    "number": 265,
+    "title": "Fashion de mahala"
   },
   {
     "transcript": "266.json",
-    "index": "266-c3fe90397cfcda28.f32"
+    "index": "266-c3fe90397cfcda28.f32",
+    "number": 266,
+    "title": "Vara nu se fac diss-uri"
   },
   {
     "transcript": "267.json",
-    "index": "267-b674c2c4b431b070.f32"
+    "index": "267-b674c2c4b431b070.f32",
+    "number": 267,
+    "title": "Punct ochit, punct lovit"
   },
   {
     "transcript": "268.json",
-    "index": "268-c0a3d9c57b231b9c.f32"
+    "index": "268-c0a3d9c57b231b9c.f32",
+    "number": 268,
+    "title": "Bucureștiul"
   },
   {
     "transcript": "269.json",
-    "index": "269-2b81d0326bb30c8e.f32"
+    "index": "269-2b81d0326bb30c8e.f32",
+    "number": 269,
+    "title": "Podcasting couch"
   },
   {
     "transcript": "270.json",
-    "index": "270-96bc81896fc2486a.f32"
+    "index": "270-96bc81896fc2486a.f32",
+    "number": 270,
+    "title": "Rulouri de șorici cu gorgonzola cu Mocanu și VF"
   },
   {
     "transcript": "271.json",
-    "index": "271-a644cb2b8c2f649b.f32"
+    "index": "271-a644cb2b8c2f649b.f32",
+    "number": 271,
+    "title": "Ăla cu George Bonea"
   },
   {
     "transcript": "272.json",
-    "index": "272-62a8fd8d6b74637f.f32"
+    "index": "272-62a8fd8d6b74637f.f32",
+    "number": 272,
+    "title": "Bolizi și Latifundiari"
   },
   {
     "transcript": "273.json",
-    "index": "273-603900c712669cc5.f32"
+    "index": "273-603900c712669cc5.f32",
+    "number": 273,
+    "title": "Țipete și țâțe cu Melinda"
   },
   {
     "transcript": "274.json",
-    "index": "274-470bc40583545864.f32"
+    "index": "274-470bc40583545864.f32",
+    "number": 274,
+    "title": "Visul lui Costel cu Raul"
   },
   {
     "transcript": "275.json",
-    "index": "275-2199dfcd501e9f5b.f32"
+    "index": "275-2199dfcd501e9f5b.f32",
+    "number": 275,
+    "title": "Tehnologie și furat curent"
   },
   {
     "transcript": "276.json",
-    "index": "276-4b8e10a244a44758.f32"
+    "index": "276-4b8e10a244a44758.f32",
+    "number": 276,
+    "title": "Impro cu Mincu, Maria, Banciu și Bardem"
   },
   {
     "transcript": "277.json",
-    "index": "277-783d09c01e10f550.f32"
+    "index": "277-783d09c01e10f550.f32",
+    "number": 277,
+    "title": "Așa mi-o ard eu cu Mocanu"
   },
   {
     "transcript": "278.json",
-    "index": "278-e92a4d665f6dacf0.f32"
+    "index": "278-e92a4d665f6dacf0.f32",
+    "number": 278,
+    "title": "Sex în vreme de război"
   },
   {
     "transcript": "279.json",
-    "index": "279-62eb9417f7e4322c.f32"
+    "index": "279-62eb9417f7e4322c.f32",
+    "number": 279,
+    "title": "Roșia asta mergea cu un calamar"
   },
   {
     "transcript": "280.json",
-    "index": "280-b17a525664c08091.f32"
+    "index": "280-b17a525664c08091.f32",
+    "number": 280,
+    "title": "E ceva în aer"
   },
   {
     "transcript": "281.json",
-    "index": "281-a8b02df25bcfe49d.f32"
+    "index": "281-a8b02df25bcfe49d.f32",
+    "number": 281,
+    "title": "foArte bUN, DaR N-AveM TItLu"
   },
   {
     "transcript": "282.json",
-    "index": "282-882db10e89e043ec.f32"
+    "index": "282-882db10e89e043ec.f32",
+    "number": 282,
+    "title": "E fierbinte"
   },
   {
     "transcript": "283.json",
-    "index": "283-23c36feaabb32736.f32"
+    "index": "283-23c36feaabb32736.f32",
+    "number": 283,
+    "title": "Rusu și Andrei"
   },
   {
     "transcript": "284.json",
-    "index": "284-1ab31ced442bd551.f32"
+    "index": "284-1ab31ced442bd551.f32",
+    "number": 284,
+    "title": "Subiecte foarte sensibile"
   },
   {
     "transcript": "285.json",
-    "index": "285-2a64a6c3f0c8d735.f32"
+    "index": "285-2a64a6c3f0c8d735.f32",
+    "number": 285,
+    "title": "Tati, ăsta a murit? cu Sorin Pârcălab"
   },
   {
     "transcript": "286.json",
-    "index": "286-1f00296cc45a113a.f32"
+    "index": "286-1f00296cc45a113a.f32",
+    "number": 286,
+    "title": "Filme si ceasuri cu Badea, Mincu si Mocanu"
   },
   {
     "transcript": "287.json",
-    "index": "287-fc5b33cc9818c322.f32"
+    "index": "287-fc5b33cc9818c322.f32",
+    "number": 287,
+    "title": "Sărutmâna pentru cichi-cichi cu Psihotrop"
   },
   {
     "transcript": "288.json",
-    "index": "288-6f66077264b93b16.f32"
+    "index": "288-6f66077264b93b16.f32",
+    "number": 288,
+    "title": "Na, noi ne-am distrat!"
   },
   {
     "transcript": "289.json",
-    "index": "289-a372dc0ffb6b388d.f32"
+    "index": "289-a372dc0ffb6b388d.f32",
+    "number": 289,
+    "title": "E o farsă"
   },
   {
     "transcript": "290.json",
-    "index": "290-80f47358f88e0669.f32"
+    "index": "290-80f47358f88e0669.f32",
+    "number": 290,
+    "title": "Vio vine mai târziu"
   },
   {
     "transcript": "291.json",
-    "index": "291-a2cb4a5bde383f15.f32"
+    "index": "291-a2cb4a5bde383f15.f32",
+    "number": 291,
+    "title": "Viermi, greieri și tequila cu Mocanu"
   },
   {
     "transcript": "292.json",
-    "index": "292-dcbca52789b6c78f.f32"
+    "index": "292-dcbca52789b6c78f.f32",
+    "number": 292,
+    "title": "Bă, lasă-mă să mă uit la film! cu Mocanu și Raul"
   },
   {
     "transcript": "293.json",
-    "index": "293-57d1041448f102a5.f32"
+    "index": "293-57d1041448f102a5.f32",
+    "number": 293,
+    "title": "La un suc de vorbă cu Dorian"
   },
   {
     "transcript": "294.json",
-    "index": "294-34facfadd6c0bded.f32"
+    "index": "294-34facfadd6c0bded.f32",
+    "number": 294,
+    "title": "Moartea domnului Costel"
   },
   {
     "transcript": "295.json",
-    "index": "295-1444978255a51328.f32"
+    "index": "295-1444978255a51328.f32",
+    "number": 295,
+    "title": "Sfaturi"
   },
   {
     "transcript": "296.json",
-    "index": "296-c044b49ace30d9d2.f32"
+    "index": "296-c044b49ace30d9d2.f32",
+    "number": 296,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "297.json",
-    "index": "297-97394f726396d18a.f32"
+    "index": "297-97394f726396d18a.f32",
+    "number": 297,
+    "title": "Eu n-am nimic dar dau drumul"
   },
   {
     "transcript": "298.json",
-    "index": "298-37a0e540bcea08b1.f32"
+    "index": "298-37a0e540bcea08b1.f32",
+    "number": 298,
+    "title": "Între showuri cu Costel"
   },
   {
     "transcript": "299.json",
-    "index": "299-0d4a5b12553ea75d.f32"
+    "index": "299-0d4a5b12553ea75d.f32",
+    "number": 299,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "300.json",
-    "index": "300-bc18c5aa37363b2b.f32"
+    "index": "300-bc18c5aa37363b2b.f32",
+    "number": 300,
+    "title": "Live în Club 99"
   },
   {
     "transcript": "301.json",
-    "index": "301-f3b2a709464499bc.f32"
+    "index": "301-f3b2a709464499bc.f32",
+    "number": 301,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "302.json",
-    "index": "302-85b862032c4083cb.f32"
+    "index": "302-85b862032c4083cb.f32",
+    "number": 302,
+    "title": "Din păcate, îmi pare rău"
   },
   {
     "transcript": "303.json",
-    "index": "303-892de8c4ece0b847.f32"
+    "index": "303-892de8c4ece0b847.f32",
+    "number": 303,
+    "title": "Ne băgăm în seamă"
   },
   {
     "transcript": "304.json",
-    "index": "304-c237b27a50934b0f.f32"
+    "index": "304-c237b27a50934b0f.f32",
+    "number": 304,
+    "title": "cu Radu Isac"
   },
   {
     "transcript": "305.json",
-    "index": "305-73e91d95a6c9da91.f32"
+    "index": "305-73e91d95a6c9da91.f32",
+    "number": 305,
+    "title": "Metode de sinucidere"
   },
   {
     "transcript": "306.json",
-    "index": "306-e2f7ad63fa5e36d4.f32"
+    "index": "306-e2f7ad63fa5e36d4.f32",
+    "number": 306,
+    "title": "DEA!"
   },
   {
     "transcript": "307.json",
-    "index": "307-e7ced73f937219a2.f32"
+    "index": "307-e7ced73f937219a2.f32",
+    "number": 307,
+    "title": "A furat, dar a și băut"
   },
   {
     "transcript": "308.json",
-    "index": "308-1e58a95071ef788a.f32"
+    "index": "308-1e58a95071ef788a.f32",
+    "number": 308,
+    "title": "Carantină si conspirații"
   },
   {
     "transcript": "309.json",
-    "index": "309-157a6df93f008203.f32"
+    "index": "309-157a6df93f008203.f32",
+    "number": 309,
+    "title": "Știri din Akasha"
   },
   {
     "transcript": "310.json",
-    "index": "310-d0d5b4434bbc891e.f32"
+    "index": "310-d0d5b4434bbc891e.f32",
+    "number": 310,
+    "title": "Bureaucracy and Fines"
   },
   {
     "transcript": "311.json",
-    "index": "311-c42d138065224d1f.f32"
+    "index": "311-c42d138065224d1f.f32",
+    "number": 311,
+    "title": "Caramele vărsate"
   },
   {
     "transcript": "312.json",
-    "index": "312-0024ca8a89d0360b.f32"
+    "index": "312-0024ca8a89d0360b.f32",
+    "number": 312,
+    "title": "Planuri de viitor"
   },
   {
     "transcript": "313.json",
-    "index": "313-e263fe52da8cbead.f32"
+    "index": "313-e263fe52da8cbead.f32",
+    "number": 313,
+    "title": "Racordat la trening"
   },
   {
     "transcript": "314.json",
-    "index": "314-b0e1477b47dfd23e.f32"
+    "index": "314-b0e1477b47dfd23e.f32",
+    "number": 314,
+    "title": "Între showuri cu Teo, Vio și Costel"
   },
   {
     "transcript": "315.json",
-    "index": "315-f4c742aed90a194a.f32"
+    "index": "315-f4c742aed90a194a.f32",
+    "number": 315,
+    "title": "Joe Rogan's Money"
   },
   {
     "transcript": "316.json",
-    "index": "316-40a54f98f499a155.f32"
+    "index": "316-40a54f98f499a155.f32",
+    "number": 316,
+    "title": "On Oil with Macanache"
   },
   {
     "transcript": "317.json",
-    "index": "317-64ba209785bda51e.f32"
+    "index": "317-64ba209785bda51e.f32",
+    "number": 317,
+    "title": "Revine \"Comedianți pe drumuri\"?"
   },
   {
     "transcript": "318.json",
-    "index": "318-e9eefcc06c27ff09.f32"
+    "index": "318-e9eefcc06c27ff09.f32",
+    "number": 318,
+    "title": "\"Le zice bine!\""
   },
   {
     "transcript": "319.json",
-    "index": "319-9def5607297a85b8.f32"
+    "index": "319-9def5607297a85b8.f32",
+    "number": 319,
+    "title": "Decât cartofi"
   },
   {
     "transcript": "320.json",
-    "index": "320-1e8bbb3bb3cfceb0.f32"
+    "index": "320-1e8bbb3bb3cfceb0.f32",
+    "number": 320,
+    "title": "3 nefumători și o p!#%@ proastă"
   },
   {
     "transcript": "321.json",
-    "index": "321-082038ce84a7736a.f32"
+    "index": "321-082038ce84a7736a.f32",
+    "number": 321,
+    "title": "Lustruiește-mi p#!@"
   },
   {
     "transcript": "322.json",
-    "index": "322-e835abd0b5f24257.f32"
+    "index": "322-e835abd0b5f24257.f32",
+    "number": 322,
+    "title": "Evening Out"
   },
   {
     "transcript": "323.json",
-    "index": "323-23acb7a99af93367.f32"
+    "index": "323-23acb7a99af93367.f32",
+    "number": 323,
+    "title": "În curul astral gol"
   },
   {
     "transcript": "324.json",
-    "index": "324-7e4de809727487d3.f32"
+    "index": "324-7e4de809727487d3.f32",
+    "number": 324,
+    "title": "Garantat sută-n mie"
   },
   {
     "transcript": "325.json",
-    "index": "325-3c438b6d8afbef01.f32"
+    "index": "325-3c438b6d8afbef01.f32",
+    "number": 325,
+    "title": "Unu scurt"
   },
   {
     "transcript": "326.json",
-    "index": "326-26b6f2c3407d2edb.f32"
+    "index": "326-26b6f2c3407d2edb.f32",
+    "number": 326,
+    "title": "Pisici, palme și miss armata"
   },
   {
     "transcript": "327.json",
-    "index": "327-a9787f2cc128b07d.f32"
+    "index": "327-a9787f2cc128b07d.f32",
+    "number": 327,
+    "title": "Anti 94"
   },
   {
     "transcript": "328.json",
-    "index": "328-e4b4380d6a4bd599.f32"
+    "index": "328-e4b4380d6a4bd599.f32",
+    "number": 328,
+    "title": "Amintiri de când ne-am apucat de stand-up"
   },
   {
     "transcript": "329.json",
-    "index": "329-64bf8af5772370b1.f32"
+    "index": "329-64bf8af5772370b1.f32",
+    "number": 329,
+    "title": "Folknele"
   },
   {
     "transcript": "330.json",
-    "index": "330-af5a305f7ecae202.f32"
+    "index": "330-af5a305f7ecae202.f32",
+    "number": 330,
+    "title": "The one with the pizza"
   },
   {
     "transcript": "331.json",
-    "index": "331-77c391f1a5875701.f32"
+    "index": "331-77c391f1a5875701.f32",
+    "number": 331,
+    "title": "🎉 5 ani de Între showuri cu Teo, Vio și Costel 🥳"
   },
   {
     "transcript": "332.json",
-    "index": "332-1102a142033a86a4.f32"
+    "index": "332-1102a142033a86a4.f32",
+    "number": 332,
+    "title": "Ultimul episod"
   },
   {
     "transcript": "333.json",
-    "index": "333-59d3093fb1995c07.f32"
+    "index": "333-59d3093fb1995c07.f32",
+    "number": 333,
+    "title": "Baby morcov gigant"
   },
   {
     "transcript": "334.json",
-    "index": "334-7875d89b9cf12e65.f32"
+    "index": "334-7875d89b9cf12e65.f32",
+    "number": 334,
+    "title": "Between shows with Şapcă, Calu' and Crețu (LIVE)"
   },
   {
     "transcript": "335.json",
-    "index": "335-d2e3a95ad9eda0ce.f32"
+    "index": "335-d2e3a95ad9eda0ce.f32",
+    "number": 335,
+    "title": "Podcasts and Stand-up Revolution"
   },
   {
     "transcript": "336.json",
-    "index": "336-9d4188d0c22d90af.f32"
+    "index": "336-9d4188d0c22d90af.f32",
+    "number": 336,
+    "title": "Ce este arta?"
   },
   {
     "transcript": "337.json",
-    "index": "337-5112d3bb15f5d848.f32"
+    "index": "337-5112d3bb15f5d848.f32",
+    "number": 337,
+    "title": "Atacuri de panică pe scenă"
   },
   {
     "transcript": "338.json",
-    "index": "338-eb9b3ae77c27b7fe.f32"
+    "index": "338-eb9b3ae77c27b7fe.f32",
+    "number": 338,
+    "title": "Reîncarnarea lui Lu-K Beats"
   },
   {
     "transcript": "339.json",
-    "index": "339-deaf513e4cab3500.f32"
+    "index": "339-deaf513e4cab3500.f32",
+    "number": 339,
+    "title": "Costel învață twitch de la Codin (Creative Monkeyz)"
   },
   {
     "transcript": "340.json",
-    "index": "340-b9eac16c2fda1456.f32"
+    "index": "340-b9eac16c2fda1456.f32",
+    "number": 340,
+    "title": "Pălinca păcii"
   },
   {
     "transcript": "341.json",
-    "index": "341-36c27dbe6cfe7445.f32"
+    "index": "341-36c27dbe6cfe7445.f32",
+    "number": 341,
+    "title": "Toți suntem cei mai buni"
   },
   {
     "transcript": "342.json",
-    "index": "342-4fc87da937b2b484.f32"
+    "index": "342-4fc87da937b2b484.f32",
+    "number": 342,
+    "title": "Costel comunică cu un corb"
   },
   {
     "transcript": "343.json",
-    "index": "343-5f2945f814f84cb0.f32"
+    "index": "343-5f2945f814f84cb0.f32",
+    "number": 343,
+    "title": "Nu se mai fac iahturi ca pe vremuri"
   },
   {
     "transcript": "344.json",
-    "index": "344-fa36c9da5a3c6535.f32"
+    "index": "344-fa36c9da5a3c6535.f32",
+    "number": 344,
+    "title": "Griji cu lapte"
   },
   {
     "transcript": "345.json",
-    "index": "345-e003623dbe41c378.f32"
+    "index": "345-e003623dbe41c378.f32",
+    "number": 345,
+    "title": "Sunt bine azi (cu Mincu)"
   },
   {
     "transcript": "346.json",
-    "index": "346-75295494dc823e5f.f32"
+    "index": "346-75295494dc823e5f.f32",
+    "number": 346,
+    "title": "Costel's dealer name"
   },
   {
     "transcript": "347.json",
-    "index": "347-d2379caf822e62e2.f32"
+    "index": "347-d2379caf822e62e2.f32",
+    "number": 347,
+    "title": "Laurențiu Denis"
   },
   {
     "transcript": "348.json",
-    "index": "348-17ec160778863a8f.f32"
+    "index": "348-17ec160778863a8f.f32",
+    "number": 348,
+    "title": "Între showuri QUIZ cu Teo, Vio și Costel (LIVE)"
   },
   {
     "transcript": "349.json",
-    "index": "349-8aa423019183d43b.f32"
+    "index": "349-8aa423019183d43b.f32",
+    "number": 349,
+    "title": "\"La Costeluș\""
   },
   {
     "transcript": "350.json",
-    "index": "350-1997602ac7ba0aae.f32"
+    "index": "350-1997602ac7ba0aae.f32",
+    "number": 350,
+    "title": "Arta te ține tânăr cu Bitză"
   }
 ]

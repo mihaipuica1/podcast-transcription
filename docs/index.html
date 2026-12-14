@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Între Showuri · Arhivă</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./archive.js"></script>
+  <link rel="stylesheet" href="./style.css?v=350">
+  <script type="module" src="./archive.js?v=350"></script>
 </head>
 <body>
 <main>
@@ -13,7 +13,11 @@
     <p id="count" aria-live="polite">Se încarcă arhiva…</p>
     <h1>Între Showuri</h1>
   </header>
-  <section aria-labelledby="search-title">
+  <nav aria-label="Arhivă">
+    <button id="find" aria-pressed="true">Căutare</button>
+    <button id="browse" aria-pressed="false">Episoade</button>
+  </nav>
+  <section id="searchPane" aria-labelledby="search-title">
     <h2 id="search-title">Caută o fază</h2>
     <form id="search">
       <label for="query">Ce îți amintești?</label>
@@ -21,16 +25,21 @@
         <input id="query" type="search" placeholder="Episodul cu gluma cu pizza" required>
         <button>Caută</button>
       </div>
-      <label class="option"><input id="semantic" type="checkbox"> Include sugestii semantice</label>
+      <label class="option"><input id="semantic" type="checkbox"> Caută și după sens</label>
+      <small>Opțional, caută idei similare chiar dacă formularea diferă. Prima utilizare descarcă modelul și indexurile pe dispozitiv.</small>
     </form>
     <p id="status" role="status"></p>
     <div id="results"></div>
   </section>
-  <section aria-labelledby="episode-title">
-    <h2 id="episode-title">Episoade</h2>
-    <label for="episode">Alege un episod</label>
-    <select id="episode"><option value="">Selectează…</option></select>
-    <div id="detail"></div>
+  <section id="episodePane" aria-label="Episoade" hidden>
+    <div class="browser">
+      <aside>
+        <label for="filter">Caută în lista de episoade</label>
+        <input type="search" id="filter" placeholder="Număr sau titlu">
+        <div id="episodes"></div>
+      </aside>
+      <article id="detail" tabindex="-1"></article>
+    </div>
   </section>
 </main>
 </body>

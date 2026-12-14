@@ -44,7 +44,8 @@ def main():
         if episode.get("summary"):
             public["summary"] = episode["summary"]
         write_json(OUTPUT / path.name, public)
-        catalog.append({"transcript": path.name, "index": index_name})
+        catalog.append({"transcript": path.name, "index": index_name,
+                        "number": episode["number"], "title": episode["title"]})
     write_json(OUTPUT / "catalog.json", catalog)
     keep = {entry[key] for entry in catalog for key in ("transcript", "index")}
     for path in OUTPUT.iterdir():
